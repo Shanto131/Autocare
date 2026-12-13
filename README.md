@@ -22,8 +22,6 @@ Pages are built on the server with PHP. The PHP logic, the HTML templates, the C
    1. Import `database/schema.sql` (creates the database `vehicle_service_db` and its tables).
    2. Import `database/seed.sql` (demo accounts and example data).
 
-   **Warning:** `schema.sql` deletes the AUTOCARE tables and creates them again, so all data in them is lost.
-   **Already have the database from an older version?** Import only `database/migrations/001_add_contact_messages.sql`. It adds the table for the Contact page and keeps your data.
 4. Check the database login in `config/database.php`. A standard XAMPP installation uses host `127.0.0.1`, user `root` and an empty password.
 5. Open `http://localhost/autocare/` (use your folder name). It opens the website in the `public` folder.
 
