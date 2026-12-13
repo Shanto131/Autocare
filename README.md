@@ -78,7 +78,6 @@ These passwords are for classroom testing only. Change or remove the demo accoun
 autocare/
 ├── index.php                    Opens the website (redirects to public/)
 ├── config/
-│   ├── app.php                  Settings: time zone, contact email, web address
 │   └── database.php             Database login and connection (getPDO)
 ├── includes/                    PHP code shared by all pages
 │   ├── bootstrap.php            Loads everything below; the first line of every page
