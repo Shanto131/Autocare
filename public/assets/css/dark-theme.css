@@ -1,0 +1,111 @@
+/* =====================================================================
+   AUTOCARE – dark mode
+   Used when the visitor switches the theme (html data-theme="dark").
+   Dark-mode rules for one page only are in that page's CSS file.
+   ===================================================================== */
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+html[data-theme="dark"] body {
+  background: #101315;
+  color: #e9e6df;
+}
+
+html[data-theme="dark"] main {
+  color: #e9e6df;
+}
+
+html[data-theme="dark"] .section-title {
+  color: #f2f6fb;
+}
+
+html[data-theme="dark"] .text-secondary {
+  color: #b0b4b3 !important;
+}
+
+html[data-theme="dark"] .border,
+html[data-theme="dark"] .border-bottom,
+html[data-theme="dark"] .border-top {
+  border-color: #304256 !important;
+}
+
+/* ---------- Cards ---------- */
+
+html[data-theme="dark"] .card {
+  background: #1b2022;
+  border-color: #393c3d;
+  color: #eee;
+}
+
+/* ---------- Forms ---------- */
+
+html[data-theme="dark"] .form-control,
+html[data-theme="dark"] .form-select,
+html[data-theme="dark"] textarea {
+  background: #171c1e;
+  border-color: #45494a;
+  color: #eee;
+}
+
+html[data-theme="dark"] .form-control::placeholder,
+html[data-theme="dark"] textarea::placeholder {
+  color: #91a1b3;
+}
+
+html[data-theme="dark"] .form-label {
+  color: #ddd;
+}
+
+/* Hints under form fields, e.g. "Use 10–72 characters" */
+html[data-theme="dark"] .form-text {
+  color: #b0b4b3;
+}
+
+/* ---------- Tables ---------- */
+
+html[data-theme="dark"] .table {
+  --bs-table-color: #e9e6df;
+  --bs-table-bg: #1b2022;
+  --bs-table-border-color: #393c3d;
+  --bs-table-striped-bg: #24292b;
+  --bs-table-hover-bg: #2a3032;
+}
+
+html[data-theme="dark"] .table thead th {
+  background: #292f31;
+  color: #f4f0e8;
+}
+
+/* ---------- Alerts ---------- */
+
+html[data-theme="dark"] .alert-info {
+  background: #1c3038;
+  border-color: #365b67;
+  color: #d4edf5;
+}
+
+html[data-theme="dark"] .alert-success {
+  background: #1d382d;
+  border-color: #37624d;
+  color: #d3f0df;
+}
+
+html[data-theme="dark"] .alert-warning {
+  background: #3b321f;
+  border-color: #6b5931;
+  color: #f7e8c1;
+}
+
+html[data-theme="dark"] .alert-danger {
+  background: #40252a;
+  border-color: #75414a;
+  color: #f6d8dd;
+}
+
+/* ---------- Footer ---------- */
+
+html[data-theme="dark"] .site-footer {
+  background: #090b0c !important;
+}

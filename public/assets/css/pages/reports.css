@@ -1,0 +1,66 @@
+/* =====================================================================
+   Admin reports page (public/admin/reports.php)
+   The report is shown as a white "paper" and prints in landscape.
+   ===================================================================== */
+
+.report-paper {
+  background: #fff;
+  color: #17212b;
+}
+
+@media print {
+  @page {
+    size: landscape;
+    margin: 12mm;
+  }
+
+  body {
+    background: #fff !important;
+    color: #000 !important;
+    font-size: 10pt;
+  }
+
+  nav,
+  footer,
+  .navbar {
+    display: none !important;
+  }
+
+  main,
+  .container,
+  .report-paper {
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .card,
+  .report-paper {
+    border: 0 !important;
+    box-shadow: none !important;
+  }
+
+  .table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+  }
+
+  .table th,
+  .table td {
+    border: 1px solid #777 !important;
+    color: #000 !important;
+    padding: 5px !important;
+  }
+
+  .badge {
+    border: 1px solid #777;
+    background: transparent !important;
+    color: #000 !important;
+  }
+
+  /* Do not split a table row over two printed pages */
+  tr {
+    page-break-inside: avoid;
+  }
+}

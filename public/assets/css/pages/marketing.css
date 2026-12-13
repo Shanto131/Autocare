@@ -1,0 +1,164 @@
+/* =====================================================================
+   Shared by the Home and About pages:
+   large serif headings, gold labels, dark sections and the final call-to-action.
+   ===================================================================== */
+
+/* ---------- Small gold labels above headings ---------- */
+
+.lux-eyebrow,
+.lux-section-kicker {
+  color: var(--lux-gold);
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.lux-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  margin-bottom: 1.5rem;
+}
+
+.lux-eyebrow > span {
+  display: inline-block;
+  width: 25px;
+  height: 1px;
+  background: var(--lux-gold);
+}
+
+/* ---------- Headings ---------- */
+
+.lux-hero h1,
+.lux-about-hero h1 {
+  margin-bottom: 1.5rem;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(3rem, 6.5vw, 5.6rem);
+  font-weight: 400;
+  letter-spacing: -0.045em;
+  line-height: 0.99;
+}
+
+/* Gold italic words, e.g. "Exceptional journeys." */
+.lux-hero h1 em,
+.lux-about-hero h1 em,
+.lux-heading em {
+  color: var(--lux-gold);
+  font-style: italic;
+  font-weight: 400;
+}
+
+.lux-heading {
+  color: #191c1e;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(2.4rem, 4.2vw, 3.8rem);
+  font-weight: 400;
+  letter-spacing: -0.04em;
+  line-height: 1.08;
+}
+
+.lux-heading-small {
+  font-size: clamp(2rem, 3.5vw, 2.85rem);
+}
+
+.lux-heading-light {
+  color: #fff;
+}
+
+.lux-lead {
+  color: #555b5e;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.3rem;
+  line-height: 1.6;
+}
+
+/* ---------- Dark sections with numbered points ---------- */
+
+.lux-promise,
+.lux-process {
+  padding: clamp(2rem, 5vw, 4.5rem);
+  background: #15191b;
+  color: #fff;
+}
+
+.lux-promise-grid article > span,
+.lux-process-step > span {
+  color: var(--lux-gold);
+  font-size: 0.65rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+}
+
+.lux-promise-grid h3,
+.lux-process-step h3 {
+  margin: 0.65rem 0;
+  font-family: Georgia, serif;
+  font-size: 1.25rem;
+  font-weight: 400;
+}
+
+.lux-promise-grid p,
+.lux-process-step p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.58);
+  font-size: 0.82rem;
+  line-height: 1.7;
+}
+
+/* ---------- Call-to-action box at the bottom ---------- */
+
+.lux-final-cta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  padding: 2.2rem 2.4rem;
+  border: 1px solid rgba(198, 165, 106, 0.45);
+  background: #eeece7;
+}
+
+.lux-final-cta p:not(.lux-section-kicker) {
+  color: #777;
+  font-size: 0.86rem;
+}
+
+.lux-final-cta .lux-heading {
+  max-width: 720px;
+}
+
+/* ---------- Dark mode ---------- */
+
+html[data-theme="dark"] .lux-heading {
+  color: #f2eee7;
+}
+
+html[data-theme="dark"] .lux-lead {
+  color: #b4b1aa;
+}
+
+html[data-theme="dark"] .lux-final-cta {
+  background: #1b2022;
+  border-color: rgba(198, 165, 106, 0.5);
+}
+
+html[data-theme="dark"] .lux-final-cta p:not(.lux-section-kicker) {
+  color: #b5b5b0;
+}
+
+/* ---------- Small screens ---------- */
+
+@media (max-width: 767.98px) {
+  .lux-final-cta {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1.7rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .lux-hero h1,
+  .lux-about-hero h1 {
+    font-size: 2.85rem;
+  }
+}

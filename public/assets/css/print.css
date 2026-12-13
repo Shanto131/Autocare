@@ -1,0 +1,43 @@
+/* =====================================================================
+   AUTOCARE – printing
+   Hides the navigation, footer, buttons and forms when a page is printed.
+   The report page adds its own print layout in pages/reports.css.
+   ===================================================================== */
+
+@media print {
+  @page {
+    margin: 15mm;
+  }
+
+  body {
+    display: block;
+    background: #fff !important;
+    color: #000 !important;
+  }
+
+  .autocare-navbar,
+  .site-footer,
+  .no-print,
+  .skip-link,
+  .btn,
+  form {
+    display: none !important;
+  }
+
+  main.container {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .card {
+    border: 1px solid #bbb !important;
+    box-shadow: none !important;
+  }
+
+  a {
+    color: #000 !important;
+    text-decoration: none !important;
+  }
+}

@@ -1,0 +1,35 @@
+/* =====================================================================
+   Contact page (public/contact.php)
+   ===================================================================== */
+
+/* Labels such as "EMAIL" and "OPENING HOURS" */
+.contact-details dt {
+  margin-bottom: 0.3rem;
+  color: #8e6d39;
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.contact-details dd {
+  margin-bottom: 1.4rem;
+  line-height: 1.7;
+}
+
+.contact-details a {
+  color: #8e6d39;
+  font-weight: 600;
+}
+
+/* "125 / 2000 characters" under the message box */
+.message-counter {
+  text-align: right;
+}
+
+/* ---------- Dark mode ---------- */
+
+html[data-theme="dark"] .contact-details dt,
+html[data-theme="dark"] .contact-details a {
+  color: var(--lux-gold-light);
+}

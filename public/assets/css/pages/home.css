@@ -1,0 +1,377 @@
+/* =====================================================================
+   Home page (public/index.php)
+   Shared heading styles are in marketing.css.
+   ===================================================================== */
+
+/* ---------- Big photo banner at the top ---------- */
+
+.lux-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  min-height: 570px;
+  border-radius: 2px;
+  background: #171b1d;
+  color: #fff;
+}
+
+.lux-hero-image {
+  position: absolute;
+  inset: 0;
+  z-index: -3;
+  background-image: url("https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=2200&q=90");
+  background-position: center 55%;
+  background-size: cover;
+  transform: scale(1.015);
+}
+
+/* Dark gradient over the photo so the text is readable */
+.lux-hero-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background:
+    linear-gradient(90deg, rgba(8, 10, 11, 0.94) 0%, rgba(8, 10, 11, 0.78) 44%, rgba(8, 10, 11, 0.12) 100%),
+    linear-gradient(0deg, rgba(8, 10, 11, 0.5), transparent 50%);
+}
+
+.lux-hero-content {
+  max-width: 760px;
+  padding: clamp(2rem, 7vw, 6.3rem);
+}
+
+.lux-hero-copy {
+  max-width: 570px;
+  margin-bottom: 2rem;
+  color: rgba(255, 255, 255, 0.76);
+  font-size: 1rem;
+  line-height: 1.85;
+}
+
+.lux-hero-note {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  margin-top: 3rem;
+  color: rgba(255, 255, 255, 0.63);
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+}
+
+.lux-note-line {
+  width: 34px;
+  height: 1px;
+  background: var(--lux-gold);
+}
+
+/* "01 / 03" in the bottom-right corner */
+.lux-hero-index {
+  position: absolute;
+  right: 2rem;
+  bottom: 2rem;
+  color: rgba(255, 255, 255, 0.55);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+}
+
+.lux-hero-index strong {
+  color: var(--lux-gold);
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+/* White outline button on the dark banner */
+.btn-lux-outline {
+  padding: 0.95rem 1.45rem;
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  border-radius: 2px;
+  color: #fff;
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+}
+
+.btn-lux-outline:hover {
+  background: #fff;
+  color: #111;
+}
+
+/* ---------- Welcome text ---------- */
+
+.lux-intro {
+  padding: 1.5rem 0 1rem;
+}
+
+/* ---------- Photo gallery (three pictures) ---------- */
+
+.lux-gallery {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 1rem;
+}
+
+.lux-gallery figure {
+  position: relative;
+  overflow: hidden;
+  min-height: 215px;
+  margin: 0;
+  background: #202426;
+}
+
+.lux-gallery figure:first-child {
+  min-height: 315px;
+}
+
+.lux-gallery img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  min-height: inherit;
+  object-fit: cover;
+  filter: saturate(0.78);
+  transition: transform 0.65s ease, filter 0.65s ease;
+}
+
+.lux-gallery figure:hover img {
+  transform: scale(1.045);
+  filter: saturate(1);
+}
+
+/* Dark fade at the bottom of each picture, behind the caption */
+.lux-gallery figure:after {
+  content: "";
+  position: absolute;
+  inset: 35% 0 0;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.78));
+}
+
+.lux-gallery figcaption {
+  position: absolute;
+  z-index: 1;
+  left: 1.25rem;
+  right: 1rem;
+  bottom: 1.15rem;
+  color: #fff;
+  font-family: Georgia, serif;
+  font-size: 1.12rem;
+}
+
+.lux-gallery figcaption span {
+  display: block;
+  margin-bottom: 0.3rem;
+  color: var(--lux-gold);
+  font: 700 0.62rem system-ui;
+  letter-spacing: 0.16em;
+}
+
+/* ---------- Service cards ---------- */
+
+.lux-text-link {
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid rgba(142, 109, 57, 0.5);
+  color: #8e6d39;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+}
+
+.lux-text-link:hover {
+  color: #60451f;
+}
+
+.lux-service-card {
+  border: 1px solid rgba(17, 19, 21, 0.12);
+  border-radius: 2px;
+  background: #fff;
+  box-shadow: none;
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.lux-service-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(198, 165, 106, 0.75);
+  box-shadow: 0 18px 38px rgba(20, 20, 20, 0.08);
+}
+
+.lux-service-card .card-body {
+  padding: 1.55rem;
+}
+
+.lux-service-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.lux-service-icon {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border: 1px solid rgba(198, 165, 106, 0.55);
+  color: #98733d;
+  font-size: 1.25rem;
+}
+
+.lux-service-number {
+  color: #999;
+  font-size: 0.57rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+}
+
+.lux-service-card h3 {
+  color: #202426;
+  font-family: Georgia, serif;
+  font-size: 1.35rem;
+  font-weight: 400;
+}
+
+.lux-service-card p {
+  min-height: 3rem;
+  color: #727779;
+  font-size: 0.87rem;
+  line-height: 1.7;
+}
+
+.lux-service-bottom {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  padding-top: 1rem;
+  border-top: 1px solid #e8e5df;
+}
+
+.lux-service-bottom strong {
+  color: #98733d;
+  font-family: Georgia, serif;
+  font-size: 1.25rem;
+  font-weight: 400;
+}
+
+.lux-service-bottom span {
+  color: #999;
+  font-size: 0.65rem;
+  letter-spacing: 0.04em;
+}
+
+/* ---------- "The AUTOCARE standard" (dark section) ---------- */
+
+.lux-promise-copy {
+  max-width: 340px;
+  color: rgba(255, 255, 255, 0.62);
+  line-height: 1.8;
+}
+
+.lux-promise-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.8rem 2rem;
+}
+
+.lux-promise-grid article {
+  padding-top: 1rem;
+  border-top: 1px solid rgba(198, 165, 106, 0.45);
+}
+
+/* ---------- Dark mode ---------- */
+
+html[data-theme="dark"] .lux-service-card {
+  background: #1b2022;
+  border-color: #393c3d;
+  color: #eee;
+}
+
+html[data-theme="dark"] .lux-service-card h3 {
+  color: #f2eee7;
+}
+
+html[data-theme="dark"] .lux-service-card p {
+  color: #b0b4b3;
+}
+
+html[data-theme="dark"] .lux-service-bottom {
+  border-color: #3a3d3d;
+}
+
+html[data-theme="dark"] .lux-service-bottom span {
+  color: #aaa;
+}
+
+html[data-theme="dark"] .lux-text-link {
+  color: var(--lux-gold-light);
+}
+
+/* ---------- Small screens ---------- */
+
+@media (max-width: 767.98px) {
+  .lux-hero {
+    min-height: 620px;
+  }
+
+  .lux-hero-overlay {
+    background:
+      linear-gradient(90deg, rgba(8, 10, 11, 0.91), rgba(8, 10, 11, 0.58)),
+      linear-gradient(0deg, rgba(8, 10, 11, 0.55), transparent);
+  }
+
+  .lux-gallery {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .lux-gallery figure {
+    min-height: 175px;
+  }
+
+  .lux-gallery figure:first-child {
+    grid-column: 1 / -1;
+    min-height: 250px;
+  }
+}
+
+@media (max-width: 480px) {
+  .lux-hero-content {
+    padding: 2rem 1.35rem;
+  }
+
+  .lux-hero-index {
+    right: 1rem;
+    bottom: 1rem;
+  }
+
+  .lux-promise-grid {
+    grid-template-columns: 1fr;
+    gap: 1.2rem;
+  }
+
+  .lux-gallery {
+    gap: 0.65rem;
+  }
+
+  .lux-gallery figure {
+    min-height: 150px;
+  }
+
+  .lux-gallery figcaption {
+    left: 0.8rem;
+    bottom: 0.8rem;
+    font-size: 0.95rem;
+  }
+}
+
+/* No zoom or lift animations for visitors who prefer less motion */
+@media (prefers-reduced-motion: reduce) {
+  .lux-gallery img,
+  .lux-service-card {
+    transition: none;
+  }
+
+  .lux-gallery figure:hover img,
+  .lux-service-card:hover {
+    transform: none;
+  }
+}

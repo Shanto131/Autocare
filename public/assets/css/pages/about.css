@@ -1,0 +1,155 @@
+/* =====================================================================
+   About page (public/about.php)
+   Shared heading styles are in marketing.css.
+   ===================================================================== */
+
+/* ---------- Photo banner at the top ---------- */
+
+.lux-about-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  min-height: 410px;
+  background: #171b1d;
+  color: #fff;
+}
+
+.lux-about-photo {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background: url("https://images.unsplash.com/photo-1486006920555-c77dcf18193c?auto=format&fit=crop&w=2000&q=88") center 53% / cover no-repeat;
+}
+
+/* Dark gradient over the photo so the text is readable */
+.lux-about-shade {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(90deg, rgba(8, 10, 11, 0.93), rgba(8, 10, 11, 0.58) 65%, rgba(8, 10, 11, 0.18));
+}
+
+.lux-about-hero-content {
+  max-width: 850px;
+  padding: clamp(2rem, 7vw, 5.5rem);
+}
+
+.lux-about-hero-content > p:last-child {
+  max-width: 590px;
+  color: rgba(255, 255, 255, 0.75);
+  line-height: 1.8;
+}
+
+/* ---------- "Who we are" ---------- */
+
+.lux-about-story {
+  padding: 1rem 0;
+}
+
+.lux-body-copy {
+  color: #73797d;
+  line-height: 1.85;
+}
+
+.lux-about-image {
+  position: relative;
+  overflow: hidden;
+  height: 360px;
+  background: #202426;
+}
+
+.lux-about-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: saturate(0.75);
+}
+
+.lux-about-image span {
+  position: absolute;
+  bottom: 1.2rem;
+  left: 1.3rem;
+  color: #fff;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-shadow: 0 1px 8px #000;
+}
+
+/* ---------- Value cards ("Our principles") ---------- */
+
+.lux-value-card {
+  min-height: 205px;
+  padding: 1.6rem 1.4rem;
+  border-top: 1px solid var(--lux-gold);
+  background: #fff;
+}
+
+.lux-value-card > span {
+  color: #9a7847;
+  font-size: 0.6rem;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+}
+
+.lux-value-card h3 {
+  margin: 1.25rem 0 0.7rem;
+  font-family: Georgia, serif;
+  font-size: 1.55rem;
+  font-weight: 400;
+}
+
+.lux-value-card p {
+  margin: 0;
+  color: #777e80;
+  font-size: 0.85rem;
+  line-height: 1.75;
+}
+
+/* ---------- "From booking to road-ready" steps ---------- */
+
+.lux-process-step {
+  display: flex;
+  gap: 1.25rem;
+  padding: 1.25rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.13);
+}
+
+.lux-process-step:last-child {
+  border-bottom: 0;
+}
+
+.lux-process-step > span {
+  min-width: 40px;
+  padding-top: 0.25rem;
+}
+
+/* ---------- Dark mode ---------- */
+
+html[data-theme="dark"] .lux-body-copy {
+  color: #b4b1aa;
+}
+
+html[data-theme="dark"] .lux-value-card {
+  background: #1b2022;
+  border-color: #393c3d;
+  color: #eee;
+}
+
+html[data-theme="dark"] .lux-value-card p {
+  color: #b0b4b3;
+}
+
+/* ---------- Small screens ---------- */
+
+@media (max-width: 767.98px) {
+  .lux-about-hero {
+    min-height: 470px;
+  }
+
+  .lux-about-image {
+    height: 280px;
+  }
+}

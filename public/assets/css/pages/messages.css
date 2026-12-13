@@ -1,0 +1,19 @@
+/* =====================================================================
+   Admin messages page (public/admin/messages.php)
+   ===================================================================== */
+
+/* Gold line on the left of messages that have not been read yet */
+.message-card.is-unread {
+  border-left: 4px solid var(--lux-gold);
+}
+
+.message-text {
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+/* ---------- Dark mode ---------- */
+
+html[data-theme="dark"] .message-card.is-unread {
+  border-left-color: var(--lux-gold);
+}

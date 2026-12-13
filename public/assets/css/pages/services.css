@@ -1,0 +1,19 @@
+/* =====================================================================
+   Services page (public/services.php)
+   ===================================================================== */
+
+.service-card {
+  border: 1px solid #e6eaee;
+  border-radius: 1rem;
+  box-shadow: 0 0.25rem 1rem rgba(20, 36, 59, 0.04);
+}
+
+.service-card .card-body {
+  padding: 1.4rem;
+}
+
+.price-tag {
+  color: #117a50;
+  font-size: 1.15rem;
+  font-weight: 800;
+}

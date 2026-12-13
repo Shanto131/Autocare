@@ -1,0 +1,293 @@
+/* =====================================================================
+   AUTOCARE – shared styles used on every page
+   Dark mode:  dark-theme.css
+   Printing:   print.css
+   One page:   pages/*.css
+   ===================================================================== */
+
+/* ---------- Colours ---------- */
+
+:root {
+  --autocare-navy: #14243b;
+  --autocare-green: #16a36a;
+  --autocare-border: #dce2e8;
+
+  --lux-ink: #111315;
+  --lux-paper: #f4f2ee;
+  --lux-gold: #c6a56a;
+  --lux-gold-light: #e3c991;
+}
+
+/* ---------- Page layout ---------- */
+
+html {
+  min-height: 100%;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--lux-paper);
+  color: var(--lux-ink);
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1.55;
+  letter-spacing: 0.005em;
+}
+
+main.container {
+  max-width: 1320px;
+  padding-top: 1.6rem !important;
+}
+
+/* "Skip to main content" link for keyboard users (visible only when focused) */
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 1rem;
+  z-index: 2000;
+  padding: 0.75rem 1rem;
+  background: #fff;
+  color: var(--autocare-navy);
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+/* ---------- Navigation bar ---------- */
+
+.autocare-navbar {
+  background: #101214 !important;
+  border-bottom: 1px solid rgba(198, 165, 106, 0.28);
+  padding: 0.9rem 0;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.12);
+}
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.22rem;
+  font-size: 1.12rem;
+  letter-spacing: 0.14em;
+}
+
+.brand-mark {
+  display: inline-grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  margin-right: 0.45rem;
+  border: 1px solid var(--lux-gold);
+  color: var(--lux-gold);
+  font-family: Georgia, serif;
+  font-size: 1.05rem;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+.brand-accent {
+  color: var(--lux-gold);
+}
+
+.brand-subtitle {
+  margin-left: 0.75rem;
+  padding-left: 0.8rem;
+  border-left: 1px solid rgba(255, 255, 255, 0.25);
+  color: #a8aaab;
+  font-size: 0.57rem;
+  font-weight: 400;
+  letter-spacing: 0.18em;
+}
+
+.autocare-navbar .nav-link {
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+  padding: 0.6rem 0.72rem !important;
+}
+
+.autocare-navbar .nav-link:hover,
+.autocare-navbar .nav-link.active {
+  color: var(--lux-gold-light);
+}
+
+/* Small gold line under the link of the current page */
+.autocare-navbar .nav-link.active:after {
+  content: "";
+  display: block;
+  width: 16px;
+  height: 1px;
+  margin: 0.28rem auto 0;
+  background: var(--lux-gold);
+}
+
+.autocare-navbar .navbar-text {
+  color: #c5c6c6;
+  font-size: 0.78rem;
+}
+
+/* The admin has many links: on laptop screens they continue on a second
+   row instead of running off the right edge of the page. */
+@media (min-width: 992px) {
+  .autocare-navbar .navbar-nav-wrap {
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+
+  .autocare-navbar .navbar-nav-wrap .nav-link,
+  .autocare-navbar .navbar-nav-wrap .navbar-text {
+    white-space: nowrap;
+  }
+}
+
+/* Light / dark theme switch */
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  white-space: nowrap;
+  border-color: rgba(198, 165, 106, 0.55) !important;
+  color: var(--lux-gold-light) !important;
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+}
+
+.theme-toggle:hover {
+  background: var(--lux-gold) !important;
+  border-color: var(--lux-gold) !important;
+  color: #111 !important;
+}
+
+.theme-icon {
+  font-size: 1rem;
+  line-height: 1;
+}
+
+/* ---------- Buttons ---------- */
+
+.btn-autocare {
+  background: var(--lux-gold);
+  border: 1px solid var(--lux-gold);
+  border-radius: 2px;
+  color: #171717;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  padding: 0.78rem 1.25rem;
+}
+
+.btn-autocare:hover,
+.btn-autocare:focus {
+  background: var(--lux-gold-light);
+  border-color: var(--lux-gold-light);
+  color: #111;
+}
+
+.btn-autocare.btn-lg {
+  padding: 0.95rem 1.45rem;
+  font-size: 0.85rem;
+}
+
+/* ---------- Headings used on many pages ---------- */
+
+.section-eyebrow {
+  margin-bottom: 0.65rem;
+  color: var(--autocare-green);
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+}
+
+.section-title {
+  color: var(--autocare-navy);
+  font-weight: 800;
+  letter-spacing: -0.025em;
+}
+
+/* ---------- Cards, forms and tables ---------- */
+
+.card {
+  border: 1px solid var(--autocare-border);
+  border-radius: 0.85rem;
+  box-shadow: 0 0.25rem 0.8rem rgba(20, 36, 59, 0.045);
+}
+
+.form-label {
+  font-weight: 600;
+}
+
+.form-control:focus {
+  border-color: var(--autocare-green);
+  box-shadow: 0 0 0 0.2rem rgba(22, 163, 106, 0.18);
+}
+
+.form-select:focus,
+.btn:focus-visible,
+.nav-link:focus-visible {
+  border-color: var(--autocare-green);
+  box-shadow: 0 0 0 0.2rem rgba(22, 163, 106, 0.22);
+}
+
+.table thead th {
+  background: #e9eef2;
+  color: var(--autocare-navy);
+}
+
+/* ---------- Footer ---------- */
+
+.site-footer {
+  margin-top: auto;
+  padding: 1rem 0;
+  border-top: 1px solid rgba(198, 165, 106, 0.28);
+  background: #101214 !important;
+  color: #fff;
+}
+
+.site-footer p,
+.site-footer .small {
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.footer-brand {
+  display: inline-block;
+  margin-bottom: 0.35rem;
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-decoration: none;
+}
+
+.footer-brand span {
+  color: var(--lux-gold);
+}
+
+.footer-links {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1.2rem;
+}
+
+.footer-links a {
+  color: var(--lux-gold-light);
+  font-size: 0.75rem;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  color: #fff;
+}
+
+/* ---------- Small screens ---------- */
+
+@media (max-width: 767.98px) {
+  main.container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .footer-links {
+    justify-content: flex-start;
+  }
+}
