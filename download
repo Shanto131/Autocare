@@ -1,3 +1,0 @@
-# Nobody may open the files in this folder from the browser.
-# (PHP still includes them normally.)
-Require all denied
